@@ -1,0 +1,123 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('../font/Inter_24pt-Regular.ttf');
+}
+body{
+    font-family: 'Inter';
+    margin: 0;
+    color: #1D1D1F;
+    display: flex;
+    flex-direction: column;
+    gap: 190px;
+}
+header{
+    background-image: url('../img/header_back.jpg');
+    background-size: cover;
+    color: white;
+    height: 100vh;
+    padding: 0 12.5%;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 13%;
+}
+.nav{
+    display: flex;
+    gap: 35px;
+}
+a{
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+}
+h1{
+    margin-top: 16.6%;
+    margin-bottom: 1.8%;
+    font-size: 96px;
+}
+h2{
+    font-size: 32px;
+    font-weight: 500;
+}
+h3{
+    font-size: 24px;
+    font-weight: 400;
+    color: #838383;
+    margin-bottom: 2%;
+}
+p{
+    line-height: 150%;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+#offer{
+    margin-bottom: 3.125%;
+}
+button{
+    width: 11.2%;
+    padding: 20px;
+    background-color: white;
+    border: 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+.about{
+    padding: 0 12.5%;
+    display: flex;
+    gap: 26%;
+}
+#digits{
+    display: flex;
+    flex-direction: column;
+    gap: 6.6%;
+}
+.digit{
+    font-size: 64px;
+    font-weight: 300;
+    line-height: 140%;
+}
+#digits .text{
+    color: #838383;
+}
+.text-big{
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 140%;
+    margin-bottom: 12%;
+}
+#about-content{
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+}
+
+.offer{
+    padding: 0 12.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+.of{
+    display: flex;
+    flex-direction: column;
+}
+.black-btn{
+    background-color: #1D1D1F;
+    color: white;
+    margin-top: 60px;
+    width: 31%;
+}
+img{
+    width: 100%;
+}
+#img1{
+    margin-top: 50%;
+}
+#img2{
+    margin-bottom: 50%;
+}
