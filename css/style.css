@@ -32,6 +32,10 @@ a{
     color: white;
     text-decoration: none;
 }
+a:hover{
+    color: #838383;
+    transition: 0.25s;
+}
 h1{
     margin-top: 16.6%;
     margin-bottom: 1.8%;
@@ -39,7 +43,8 @@ h1{
 }
 h2{
     font-size: 32px;
-    font-weight: 500;
+    font-weight: bold;
+    margin: 0;
 }
 h3{
     font-size: 24px;
@@ -57,12 +62,19 @@ p{
     margin-bottom: 3.125%;
 }
 button{
-    width: 11.2%;
+    width: 180px;
+    height: 60px;
     padding: 20px;
     background-color: white;
-    border: 0;
+    border: 1px solid white;
     font-size: 17px;
     font-weight: 600;
+}
+button:hover{
+    background-color: #1D1D1F;
+    color: white;
+    transition: 0.25s;
+    cursor: pointer;
 }
 .about{
     padding: 0 12.5%;
@@ -93,31 +105,102 @@ button{
     flex-direction: column;
     width: 35%;
 }
-
 .offer{
     padding: 0 12.5%;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 60px;
+    flex-direction: column;
+    gap: 120px;
 }
 .of{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.offer-content{
+    width: 40%;
 }
 .black-btn{
     background-color: #1D1D1F;
     color: white;
     margin-top: 60px;
-    width: 31%;
 }
-img{
+.black-btn:hover{
+    background-color: white;
+    color: #1D1D1F;
+    border: 1px solid #1D1D1F;
+    cursor: pointer;
+}
+.offer-img{
+    width: 40%;
+}
+.quote{
+    display: flex;
+    flex-direction: column;
+    padding: 0 12.5%;
+    width: 50%;
+}
+.quote-text{
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 150%;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.descriptor{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 0;
+}
+
+.services{
+    padding: 0 12.5%;
+}
+.service{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 40px 0;
+}
+.service p{
+    width: 40%;
+}
+
+footer{
+    padding: 5% 12.5%;
+    background-color: #1D1D1F;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.company p{
+    margin-top: 48px;
+    margin-bottom: 30px;
+    color: #838383;
+}
+.company img:hover{
+    opacity: 0.5;
+    transition: 0.25s;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+}
+.form{
+    width: 40%;
+}
+input{
     width: 100%;
+    height: 44px;
+    background: none;
+    margin-top: 30px;
+    color: white;
+    border: none;
+    border-bottom: 1px solid #838383;
+    background-image: url('../img/Arrow.svg');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 24px;
 }
-#img1{
-    margin-top: 50%;
-}
-#img2{
-    margin-bottom: 50%;
-}
+
